@@ -26,7 +26,7 @@ The example uses Python 3.12, `grpcio`, `protobuf` and NumPy, and imports the cl
 
 ### Requests and results
 
-Only two calls are defined. The field meanings, types and shapes are fixed below; no metadata is exchanged.
+Only two calls are defined. The field meanings, types and shapes are fixed below; no metadata is exchanged. 
 
 | RPC | Request | Response |
 |---|---|---|
