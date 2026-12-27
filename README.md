@@ -54,7 +54,7 @@ Invalid action dimensions, non-finite values, invalid quaternions, and values ou
 | `eef_quat` | `[2,4]` float32 | Left then right end-effector world orientation, quaternion `[x,y,z,w]`. |
 | `gripper_pos` | `[2]` float32 | Absolute positions of the left and right driven gripper joints, in radians. |
 
-Each row above describes **one environment**. All 77 listed joints are revolute; default velocities are zero. The 77 joint names, in their exact observation order, are:
+Each row above describes **one environment**. All 77 listed joints are revolute; default velocities are zero. The 77 joint names, in their exact observation order, are: 
 
 ```python
 joint_names = [
