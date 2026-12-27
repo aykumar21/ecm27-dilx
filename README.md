@@ -6,7 +6,7 @@ This repository provides the Chamber Service simulation, evaluation service, tel
 
 The policy connects as a gRPC client to `ecm27.policy.v1.Policy`. The evaluator runs the gRPC server and supplies the endpoint to the policy container. The complete message definitions are in [`policy_v1.proto`](robofinals/distributed/policy_v1.proto); the field semantics are specified below. The service sends observations and accepts actions; scores and evaluator records are not part of the policy interface.
 
-### Build and deliver a policy image
+### Build and deliver a policy image 
  
 Build a Linux `amd64` policy image whose default entrypoint starts the client without additional command-line arguments. The evaluator sets the environment variable `ECM27_EVAL_ENDPOINT` to the server's `host:port` address. The client connects to this address; it does not need to listen on an incoming port. The evaluator keeps the policy process running while evaluation is in progress and stops it afterwards. Include the model weights and runtime dependencies needed by the entrypoint in the image, and provide the image's CPU, GPU and GPU-memory requirements with the image.
 
