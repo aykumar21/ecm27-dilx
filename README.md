@@ -116,7 +116,7 @@ Default joint positions are zero except for the following radians (indices are z
 ### Actions
 
 Prefer the 19-dimensional format. Both arms use absolute end-effector target poses in the robot root frame, `[x,y,z,qx,qy,qz,qw]`; positions are metres and quaternions use `[x,y,z,w]`. The service normalizes each arm's quaternion before applying the action and rejects quaternion norms below `1e-6` as invalid. The action layout is:
-
+ 
 | Index | Command |
 |---|---|
 | `0:7` | Left arm target pose. |
