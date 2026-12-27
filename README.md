@@ -166,7 +166,7 @@ Set `--ipc_host` to an address reachable by the policy and pass that address to 
 
 ## Teleoperation and replay
 
-Run teleoperation from an X11 session with a reachable VR controller:
+Run teleoperation from an X11 session with a reachable VR controller: 
 
 ```bash
 ./scripts/run_teleop.sh
