@@ -20,7 +20,7 @@ docker build -f examples/policy_docker/Dockerfile -t ecm27-policy:latest .
 docker save -o ecm27-policy.tar ecm27-policy:latest
 ```
 
-The example's [`Dockerfile.dockerignore`](examples/policy_docker/Dockerfile.dockerignore) restricts the build context; add your model files to its allowlist when adapting it. The evaluator provides the network and endpoint, for example by starting the image with `--network <evaluator-network> -e ECM27_EVAL_ENDPOINT=simulator:50000`. The simulator must be reachable at that address. A simulator running outside the policy container binds to an address reachable on the selected network using `--ipc_host`; `127.0.0.1` inside a policy container refers to that container itself.
+The example's [`Dockerfile.dockerignore`](examples/policy_docker/Dockerfile.dockerignore) restricts the build context; add your model files to its allowlist when adapting it. The evaluator provides the network and endpoint, for example by starting the image with `--network <evaluator-network> -e ECM27_EVAL_ENDPOINT=simulator:50000`. The simulator must be reachable at that address. A simulator running outside the policy container binds to an address reachable on the selected network using `--ipc_host`; `127.0.0.1` inside a policy container refers to that container itself. 
 
 The example uses Python 3.12, `grpcio`, `protobuf` and NumPy, and imports the client and generated message definitions from this repository. Participants may use another language or implementation that follows the same protobuf definition. Isaac Sim and Isaac Lab are required by the evaluator, not by the policy client.
 
